@@ -1,0 +1,20 @@
+@mixin bgImage($url, $color){
+    background-image: linear-gradient(transparentize($color, .6%) 0%, transparentize($color, .6%) 100%), url($url);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top center;
+};
+
+@mixin headingBorder($colorTxt, $colorLn){
+    color: $colorTxt;
+    display: inline-block;
+
+    &::after{
+        content: '';
+        height: 1rem;
+        width: 100%;
+        background-color: $colorLn;
+        display: block;
+        margin: -1.2rem 0 0 0;
+    }
+}

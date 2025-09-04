@@ -1,0 +1,37 @@
+@use '../custom' as *;
+
+html, body {
+    overflow-x: hidden
+}
+
+.btn-header {
+    // Bg, Border, Color Texto, Hover: bg, border, txt
+    @include button-variant($primary, transparent, $dark, darken($primary, 10%), transparent, darken($dark, 10%));
+    @include button-size(1rem, 3rem, 2rem, 0);
+    text-decoration: none;
+    font-weight: 700;
+    display: block;
+    text-align: center;
+    margin-top: 2rem;
+    border-radius: .5rem;
+
+
+    @include media-breakpoint-up(md) {
+        display: inline-block;
+    }
+}
+
+.btn-contacto {
+    @include button-variant($primary, transparent, $dark, darken($primary, 10%), transparent, darken($dark, 10%));
+    @include button-size(1rem, 3rem, 2rem, .5rem);
+    font-weight: 700;
+    display: block;
+    width: 100%;
+    margin-top: 1rem;
+
+    @include media-breakpoint-up(md) {
+        display: inline-block;
+        width: auto;
+    }
+
+}

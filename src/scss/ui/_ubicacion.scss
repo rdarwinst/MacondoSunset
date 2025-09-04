@@ -1,0 +1,10 @@
+@use '../custom' as *;
+@use 'utils/mixins' as m;
+
+.ubicacion {
+    h2 {
+        @include media-breakpoint-up(md) {
+            @include m.headingBorder($dark, $primary);
+        }
+    }
+}

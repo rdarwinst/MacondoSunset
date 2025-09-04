@@ -1,0 +1,24 @@
+// Colores
+$amarillo: #f2cb05;
+$negro: #0d0d0d;
+$cafe: #250101;
+$gris: #eceff1;
+
+$primary: $amarillo;
+$secondary: $cafe;
+$dark: $negro;
+$light: $gris;
+
+// Tipografías
+$headings-font-family: "Montserrat", sans-serif;
+$headings-font-weight: 700;
+$font-family-sans-serif: "Montserrat", sans-serif;
+$font-size-root: 62.5%;
+$font-size-base: 1.8rem;
+$h1-font-size: 4.5rem;
+$h2-font-size: 3.6rem;
+// Espaciado 
+$spacer: 5rem;
+
+// Importar Bootstrap
+@import '../../node_modules/bootstrap/scss/bootstrap.scss';

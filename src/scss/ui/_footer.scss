@@ -1,0 +1,14 @@
+@use '../custom' as *;
+@use 'utils/mixins' as m;
+
+.footer {
+    img {
+        max-width: 20rem;
+    }
+
+    h4 {
+        @include media-breakpoint-up(md) {
+            @include m.headingBorder($dark, $primary);
+        }
+    }
+}
